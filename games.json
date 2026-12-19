@@ -8,17 +8,17 @@
     {
       "id": "ac-no-lan-chu",
       "title": "Ác Nô Lấn Chủ: Giết Chóc Hệ Thống",
-      "subtitle": "Hành Động Nhập Vai Tu Tiên • Chuẩn Nguyên Tác 383 Chương",
+      "subtitle": "Hành Động 2D Đi Cảnh Hoạt Hình • Biến Hình Cảnh Giới Kiểu Cậu Bé Rồng",
       "url": "https://top1game.github.io/ac-no-lan-chu/",
       "repo": "https://github.com/top1game/ac-no-lan-chu",
       "cover": "./assets/covers/ac-no-lan-chu.svg",
       "status": "live",
       "featured": true,
-      "genres": ["Tu Tiên ARPG", "Hệ Thống", "Hành Động"],
+      "genres": ["Tu Tiên ARPG", "Hệ Thống", "Hành Động 2D"],
       "tech": ["Phaser 3", "IndexedDB (Dexie)", "GSAP", "Web Audio"],
       "players": "1 Người (PC)",
       "chapters": "8 Hồi (Chương 1 → 383) + Vô Tận Bí Cảnh",
-      "description": "Xuyên không thành nhị thiếu gia Thẩm Dục bị ác nô lấn chủ, thức tỉnh Giết Chóc Hệ Thống! Trảm ác nô nhận Thủ Sát x10, điều khiển Chân Thủy Chín Kiếm, dùng Ẩn Khí Quyết làm Lão Lục, bấm [+] thăng cảnh giới từ Đoán Thể tới Bán Thần!"
+      "description": "Game hành động đi cảnh 2D nhân vật hoạt hình phong cách Cậu Bé Rồng! Chạy nhảy trên mái ngói Thẩm Phủ, gồng Tụ Khí, chém combo cận chiến, biến đổi y phục & hào quang qua 9 Đại Cảnh Giới (Đoán Thể → Bán Thần) chuẩn nguyên tác 383 chương!"
     },
     {
       "id": "slot-2",
