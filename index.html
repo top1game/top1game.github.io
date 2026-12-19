@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top1Game Portal — Kho Game Web PC Chuyên Nghiệp</title>
+  <meta name="description" content="Cổng game trình duyệt PC Top1Game. Trải nghiệm các tựa game nhập vai, tu tiên, hành động và chiến thuật mượt mà với WebGL & IndexedDB." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/portal.css" />
+</head>
+<body>
+  <header class="portal-header">
+    <div class="container header-inner">
+      <a href="./" class="brand">
+        <img src="./favicon.svg" alt="Top1Game" class="brand-logo" />
+        <div>
+          <span class="brand-name">TOP1GAME</span>
+          <span class="brand-sub">PC WebGL & HTML5 Game Studio</span>
+        </div>
+      </a>
+
+      <div class="search-box">
+        <input id="search-input" type="search" placeholder="Tìm kiếm tựa game, thể loại, cốt truyện..." />
+      </div>
+
+      <nav class="header-links">
+        <a href="#catalog" class="nav-link">Kho Game</a>
+        <a href="#architecture" class="nav-link">Kiến Trúc Portal</a>
+        <a id="portal-org-link" href="https://github.com/top1game" target="_blank" rel="noopener" class="nav-btn">GitHub Org</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SPOTLIGHT -->
+    <section class="hero-section">
+      <div class="container hero-grid" id="hero-featured">
+        <div class="hero-copy">
+          <span class="badge-live">🔥 TỰA GAME NỔI BẬT • ĐÃ PHÁT HÀNH</span>
+          <h1 id="hero-title">Ác Nô Lấn Chủ: Giết Chóc Hệ Thống</h1>
+          <p id="hero-desc">
+            Chuyển thể chuẩn nguyên tác 383 chương: Xuyên không thành Thẩm Dục, mở Tân Thủ Gói Quà nhận Chân Thủy Chín Kiếm, diệt ác nô nhận Thủ Sát x10, dùng Ẩn Khí Quyết làm Lão Lục và bấm [+] thăng cảnh giới tới Bán Thần!
+          </p>
+          <div class="hero-meta">
+            <span>🎮 Phaser 3 WebGL</span>
+            <span>💾 Lưu Tiến Trình IndexedDB</span>
+            <span>⚔ 8 Hồi Cốt Truyện + Vô Tận Bí Cảnh</span>
+          </div>
+          <div class="hero-actions">
+            <a id="hero-play-btn" href="https://top1game.github.io/ac-no-lan-chu/" class="btn-primary">▶ Chơi Ngay Trên Trình Duyệt</a>
+            <button id="hero-detail-btn" class="btn-secondary">Xem Chi Tiết & Phím Điều Khiển</button>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img id="hero-cover" src="./assets/covers/ac-no-lan-chu.svg" alt="Ác Nô Lấn Chủ: Giết Chóc Hệ Thống" />
+        </div>
+      </div>
+    </section>
+
+    <!-- CATALOG -->
+    <section id="catalog" class="catalog-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Danh Sách Trò Chơi</h2>
+            <p class="muted">Mỗi game là một dự án độc lập, tối ưu cho màn hình máy tính và lưu dữ liệu cục bộ an toàn.</p>
+          </div>
+          <div id="genre-filters" class="filter-pills"></div>
+        </div>
+
+        <div id="games-grid" class="games-grid"></div>
+      </div>
+    </section>
+
+    <!-- ARCHITECTURE FOR FUTURE GAMES -->
+    <section id="architecture" class="arch-section">
+      <div class="container">
+        <div class="arch-card">
+          <div>
+            <span class="badge-arch">KIẾN TRÚC MỞ RỘNG NHIỀU GAME</span>
+            <h3>Thêm Game Mới Chỉ Trong 2 Bước</h3>
+            <p class="muted">
+              <strong>top1game.github.io</strong> đóng vai trò Cổng Game (Portal). Mỗi tựa game mới được phát triển ở một repository riêng (ví dụ: <code>top1game/ten-game-moi</code> → tự động chạy tại <code>https://top1game.github.io/ten-game-moi/</code>) và chỉ cần khai báo thêm 1 object vào file <code>games.json</code> để xuất hiện ngay trên trang chủ.
+            </p>
+          </div>
+          <div class="arch-steps">
+            <div class="step-pill"><b>1.</b> Tạo repo riêng <code>top1game/&lt;slug&gt;</code> & bật GitHub Pages</div>
+            <div class="step-pill"><b>2.</b> Thêm metadata vào <code>games.json</code> của Portal</div>
+            <div class="step-pill"><b>3.</b> Mỗi game dùng IndexedDB riêng biệt không xung đột</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="portal-footer">
+    <div class="container footer-inner">
+      <span>© 2026 <strong>Top1Game</strong> — Cổng Game Web PC Thuần Việt</span>
+      <span class="muted">Chạy hoàn toàn trên trình duyệt • Không cần cài đặt</span>
+    </div>
+  </footer>
+
+  <!-- GAME DETAIL MODAL -->
+  <div id="detail-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-top">
+        <h3 id="modal-title"></h3>
+        <button id="modal-close" class="btn-close">✕</button>
+      </div>
+      <img id="modal-cover" class="modal-cover" alt="" />
+      <p id="modal-desc" class="muted"></p>
+      <div id="modal-specs" class="modal-specs"></div>
+      <div class="modal-actions">
+        <a id="modal-repo" href="#" target="_blank" rel="noopener" class="btn-secondary">Mã Nguồn GitHub</a>
+        <a id="modal-play" href="#" class="btn-primary">▶ Vào Game Ngay</a>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/portal.js"></script>
+</body>
+</html>

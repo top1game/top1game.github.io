@@ -1,0 +1,39 @@
+{
+  "portal": {
+    "name": "Top1Game",
+    "tagline": "Cổng Game Web HTML5 / WebGL Chuyên Nghiệp Trên Trình Duyệt PC",
+    "org": "top1game"
+  },
+  "games": [
+    {
+      "id": "ac-no-lan-chu",
+      "title": "Ác Nô Lấn Chủ: Giết Chóc Hệ Thống",
+      "subtitle": "Hành Động Nhập Vai Tu Tiên • Chuẩn Nguyên Tác 383 Chương",
+      "url": "https://top1game.github.io/ac-no-lan-chu/",
+      "repo": "https://github.com/top1game/ac-no-lan-chu",
+      "cover": "./assets/covers/ac-no-lan-chu.svg",
+      "status": "live",
+      "featured": true,
+      "genres": ["Tu Tiên ARPG", "Hệ Thống", "Hành Động"],
+      "tech": ["Phaser 3", "IndexedDB (Dexie)", "GSAP", "Web Audio"],
+      "players": "1 Người (PC)",
+      "chapters": "8 Hồi (Chương 1 → 383) + Vô Tận Bí Cảnh",
+      "description": "Xuyên không thành nhị thiếu gia Thẩm Dục bị ác nô lấn chủ, thức tỉnh Giết Chóc Hệ Thống! Trảm ác nô nhận Thủ Sát x10, điều khiển Chân Thủy Chín Kiếm, dùng Ẩn Khí Quyết làm Lão Lục, bấm [+] thăng cảnh giới từ Đoán Thể tới Bán Thần!"
+    },
+    {
+      "id": "slot-2",
+      "title": "Dự Án Game #2 (Mở Rộng)",
+      "subtitle": "Kiến Trúc Repo Độc Lập",
+      "url": "#",
+      "repo": "#",
+      "cover": "./assets/covers/coming-soon.svg",
+      "status": "coming_soon",
+      "featured": false,
+      "genres": ["Chiến Thuật", "Hệ Thống"],
+      "tech": ["Phaser 3 / Three.js", "IndexedDB"],
+      "players": "1-2 Người",
+      "chapters": "Đang lên ý tưởng",
+      "description": "Mỗi tựa game mới sẽ là một repository riêng trong tổ chức top1game và tự động hiển thị tại đây thông qua games.json."
+    }
+  ]
+}
