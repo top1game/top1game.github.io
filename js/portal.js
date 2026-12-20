@@ -148,4 +148,9 @@ function openModal(game) {
   document.getElementById('detail-modal').classList.remove('hidden');
 }
 
+// Chặn zoom trên Safari iPhone
+['gesturestart', 'gesturechange', 'gestureend'].forEach((evt) => {
+  document.addEventListener(evt, (e) => e.preventDefault(), { passive: false });
+});
+
 initPortal();

@@ -11,6 +11,11 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
+html, body {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
 body {
   background: radial-gradient(circle at top right, #111c3a 0%, var(--bg) 52%);
   color: var(--text);
@@ -228,7 +233,12 @@ body {
 .game-card.coming-soon { opacity: 0.72; }
 
 .card-cover { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; background: #090e1a; }
-.card-body { padding: 18px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.card-html, body {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body { padding: 18px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .card-tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .tag-chip {
   font-size: 11px;
